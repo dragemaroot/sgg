@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "https://dragemaroot@bitbucket.org/dragemaroot/sgg.git",
+  "author": "<dragemaroot@gmail.com>",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "firebase-deploy": "node ./deploy.js"
+  },
+  "dependencies": {
+    "shelljs": "^0.8.5"
+  }
+}

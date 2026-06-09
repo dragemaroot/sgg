@@ -1,0 +1,34 @@
+{
+  "hosting": {
+    "public": "client/dist/spa",
+    "ignore": ["firebase.json", "**/.*", "**/node_modules/**"],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html",
+        "function": "api"
+      }
+    ],
+    "appAssociation": "AUTO",
+    "headers": [
+      {
+        "source": "/service-worker.js",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      }
+    ]
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "functions": {
+  },
+  "storage": {
+    "rules": "storage.rules"
+  }
+}

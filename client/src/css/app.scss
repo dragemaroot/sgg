@@ -1,0 +1,114 @@
+// app global css in SCSS form
+html {
+  min-width: 100%;
+  min-height: 100%;
+}
+body {
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  min-width: 100%;
+  min-height: 100%;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px; 
+}
+.scroll::-webkit-scrollbar-track {
+  background: rgb(213,213,218); 
+}
+
+.scroll::-webkit-scrollbar-thumb {
+  background-color: #9E9EA0; 
+  border-radius: 5px;
+}
+
+
+body::-webkit-scrollbar {
+  width: 10px; 
+}
+
+body::-webkit-scrollbar-track {
+  background: rgb(213,213,218); 
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: #9E9EA0; 
+  border-radius: 5px;
+}
+
+.q-tab-panel {
+  padding: 0 16px;
+}
+
+.center{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.space {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.end {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+.shadow {
+  box-shadow: 0px 3px 5px #00000010;
+}
+.grid-4{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 16px;
+}
+.grid-3{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+.grid-2{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.grid-1{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.title {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+.subtitle {
+  font-size: 1.0em;
+  font-weight: bold;
+  color: #898080;
+}
+.fixed-table {
+  .q-table {
+    table-layout: fixed !important;
+  }
+  th {
+    white-space: initial !important;
+  }
+  td {
+    white-space: initial;
+  }
+}  
+.q-panel {
+  overflow-x: hidden !important; 
+}
+
+.border {
+  padding: 0 10px;
+  border: 1px solid #c2c2c2;
+  border-radius: 5px;
+}

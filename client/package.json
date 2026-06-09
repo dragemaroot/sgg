@@ -1,0 +1,49 @@
+{
+  "version": "0.0.1",
+  "description": "Sessión de Directorio",
+  "productName": "Sessión de Directorio",
+  "author": "",
+  "private": true,
+  "scripts": {
+    "lint": "eslint --ext .js,.vue ./",
+    "start": "quasar dev",
+    "format": "prettier --write \"**/*.{js,vue,scss,html,md,json}\" --ignore-path .gitignore",
+    "test": "echo \"No test specified\" && exit 0"
+  },
+  "dependencies": {
+    "@quasar/extras": "^1.13.6",
+    "axios": "^0.27.2",
+    "core-js": "^3.22.4",
+    "dayjs": "^1.11.2",
+    "echarts": "^5.3.3",
+    "firebase": "9.8.1",
+    "highcharts": "^10.1.0",
+    "highcharts-vue": "^1.4.0",
+    "joi": "^17.6.0",
+    "quasar": "^2.6.6",
+    "quasar-extra-components": "3.0.5",
+    "vue": "^3.2.33",
+    "vue-echarts": "^6.2.3",
+    "vue-router": "^4.0.15",
+    "vuex": "^4.0.2"
+  },
+  "devDependencies": {
+    "@quasar/app-vite": "^1.0.0",
+    "autoprefixer": "^10.4.7",
+    "dotenv": "^16.0.0",
+    "eslint": "^8.15.0",
+    "eslint-plugin-vue": "^8.7.1",
+    "workbox-build": "^6.5.0",
+    "workbox-cacheable-response": "^6.5.0",
+    "workbox-core": "^6.5.0",
+    "workbox-expiration": "^6.5.0",
+    "workbox-precaching": "^6.5.0",
+    "workbox-routing": "^6.5.0",
+    "workbox-strategies": "^6.5.0"
+  },
+  "engines": {
+    "node": ">=18",
+    "npm": ">= 6.13.4",
+    "yarn": ">= 1.21.1"
+  }
+}
