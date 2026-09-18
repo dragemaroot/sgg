@@ -171,10 +171,6 @@ export default {
               (x) =>
                 x.subject
                   ?.toLowerCase()
-                  .includes(filter.subject.toLowerCase()) ||
-                x.correlative
-                  ?.toString()
-                  .toLowerCase()
                   .includes(filter.subject.toLowerCase())
             );
           }
