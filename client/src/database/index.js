@@ -1,3 +1,4 @@
+import Base from "./Base";
 import Record from "./Record";
 import Origin from "./Origin";
 import Responsible from "./Responsible";
@@ -13,5 +14,6 @@ export const responsibleDB = new Responsible();
 export const bookDB = new Book();
 export const destinationDB = new Destination();
 export const userDB = new User();
+export const guestUserDB = new Base().link("guestUsers");
 
 export const versionAppDB = new VersionApp();

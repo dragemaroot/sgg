@@ -47,6 +47,8 @@
 <script>
 import { mapState, mapActions } from "vuex";
 
+const GUEST_UID = "xhQDZ7jZjLhP9eq6R6pVuLFJOr62";
+
 export default {
   props: ["mini"],
   computed: mapState({
@@ -111,6 +113,13 @@ export default {
 
     setSideBar() {
       this.items = [];
+      if (
+        this.account?.id === GUEST_UID ||
+        this.account?.email?.toLowerCase() === "invitado@else.com.pe"
+      ) {
+        this.items = this.allRoutes.filter((r) => r.id === "reports");
+        return;
+      }
       for (let route of this.allRoutes) {
         if (route.permissions === "*") {
           this.items.push(route);

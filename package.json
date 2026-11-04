@@ -6,7 +6,7 @@
   "license": "MIT",
   "private": true,
   "scripts": {
-    "firebase-deploy": "node ./deploy.js"
+    "deploy": "node ./deploy.js"
   },
   "dependencies": {
     "shelljs": "^0.8.5"

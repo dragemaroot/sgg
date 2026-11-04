@@ -18,6 +18,10 @@ export default class User extends Base {
     return axios.patch(`${this.getLink()}/${id}`, data);
   }
 
+  updateGuest(data) {
+    return axios.patch(`${this.getLink()}/guest`, data);
+  }
+
   remove(id) {
     return axios.delete(`${this.getLink()}/${id}`);
   }

@@ -29,6 +29,24 @@ router.post("/", async (req, res, next) => {
   }
 });
 
+const schemaGuest = Joi.object({
+  alias: Joi.string().min(6).required(),
+  days: Joi.number().integer().min(0).max(10).required(),
+});
+
+router.patch("/guest", async (req, res, next) => {
+  try {
+    const { error, value } = schemaGuest.validate(req.body);
+    if (error) {
+      throw new BadRequest(error);
+    }
+    await controller.updateGuestUser(value);
+    return res.status(200).send({ status: "success" });
+  } catch (e) {
+    return next(e);
+  }
+});
+
 const schemaPatch = Joi.object({
   name: Joi.string().required(),
   password: Joi.string().optional().allow(""),

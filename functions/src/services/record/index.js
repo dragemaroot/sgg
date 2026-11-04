@@ -2,7 +2,6 @@ const Joi = require("joi");
 const express = require("express");
 const { BadRequest } = require("@util/error");
 const controller = require("./controller");
-const onlyAdmin = require("../middleware/onlyAdmin");
 const router = express.Router();
 
 const schemaPost = Joi.object({
@@ -69,7 +68,7 @@ const schemaReportDocx = Joi.object({
   destination: Joi.array().items(Joi.string()),
   status: Joi.array().items(Joi.string()),
 });
-router.get("/report/docx", onlyAdmin, async (req, res, next) => {
+router.get("/report/docx", async (req, res, next) => {
   try {
     const { error, value } = schemaReportDocx.validate(req.query);
     if (error) {
